@@ -34,7 +34,7 @@ function RegisterForm() {
       setMessage("Registration successful! Please log in.");
       navigate("/login");
     } catch (error) {
-      if (error.resonse) {
+      if (error.response) {
         setMessage(JSON.stringify(error.response.data));
       } else {
         setMessage("An error occurred. Please try again.");

@@ -47,7 +47,7 @@ function ProductDetailPage() {
 
     return (
         <div>
-            <a  className={styles.backLink} onClick={() => navigate(-1)}>Back to products</a>
+            <a className={styles.backLink} onClick={() => navigate(-1)}>Back to products</a>
             <img src={product.image} alt={product.product_name} />
             <h1>{product.product_name}</h1>
             <p>£{product.price}</p>

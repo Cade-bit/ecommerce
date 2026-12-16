@@ -4,7 +4,7 @@ import styles from './ProductItem.module.css'
 function ProductItem({ product }) {
     return (
         <li className={styles.productCard}>
-            <Link to={"/products/:slug"}>
+            <Link to={"/products/:id"}>
                 <img src={product.image} alt={product.product_name}/>
             </Link>
             <div className={styles.productInfo}>

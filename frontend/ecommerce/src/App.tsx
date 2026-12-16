@@ -115,7 +115,7 @@ function App() {
 
           
           <Route path="/categories/:slug" element={<CategoryPage categories={categories} catError={catError} categoriesLoading={categoriesLoading} products={products} error={error} />}></Route>
-          <Route path="/products/:slug" element={<ProductDetailPage />}></Route>
+          <Route path="/products/:id" element={<ProductDetailPage />}></Route>
           <Route path="/contact" element={<ContactPage />}></Route>
           <Route path="/login" element={<LogInPage />}></Route>
           <Route path="/register" element={<RegisterPage />}></Route>
